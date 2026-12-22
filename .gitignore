@@ -1,2 +1,9 @@
 .venv/
 __pycache__/
+
+# LTspice auto-generated simulation outputs
+*.raw
+*.op.raw
+*.log
+*.net
+*.fft
